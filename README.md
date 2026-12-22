@@ -1,5 +1,7 @@
 <h1 align="left">Olá, programadores! Sou o Leonardo.</h1>
 
+> **Projetos comerciais e portfólio atual:** [@devbraga-professional](https://github.com/devbraga-professional) · [Site e cases em produção](https://devbraga-professional-lp.vercel.app/)
+
 ###
 
 # 👋 Sobre mim
