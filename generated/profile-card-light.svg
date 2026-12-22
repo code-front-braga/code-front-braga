@@ -7,69 +7,62 @@
 
   <rect x="0.75" y="0.75" width="838.5" height="326.5" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
 
-  <!-- Top bar -->
   <line x1="0" y1="48" x2="840" y2="48" stroke="#e2e8f0" stroke-width="1"/>
-  <circle cx="28" cy="24" r="4" fill="#0f766e"/>
+  <circle cx="28" cy="24" r="4" fill="#0891b2"/>
   <text x="42" y="28" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">PROFILE.SPEC</text>
   <text x="150" y="28" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">/ code-front-braga</text>
   <text x="812" y="28" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">atualizado em 22/12/2026</text>
 
-  <!-- Vertical separator -->
   <line x1="432" y1="68" x2="432" y2="300" stroke="#e2e8f0" stroke-width="1"/>
 
-  <!-- Left column: Spec sheet -->
-  <text x="34" y="68" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">VISÃO GERAL</text>
+  <text x="34" y="68" fill="#0891b2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">VISÃO GERAL</text>
   
-    <text x="34" y="92" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Cargo</text>
-    <text x="128" y="92" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Frontend / Tech Lead Pleno</text>
-    <text x="34" y="119" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Local</text>
-    <text x="128" y="119" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Lauro de Freitas, BA</text>
-    <text x="34" y="146" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Formação</text>
-    <text x="128" y="146" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Ciência da Computação (7º sem.)</text>
-    <text x="34" y="173" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Principal</text>
-    <text x="128" y="173" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Next.js · React · TypeScript</text>
-    <text x="34" y="200" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Dados</text>
-    <text x="128" y="200" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Prisma · PostgreSQL</text>
-    <text x="34" y="227" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Qualidade</text>
-    <text x="128" y="227" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Zod · Better Auth · RHF</text>
-    <text x="34" y="254" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">UI</text>
-    <text x="128" y="254" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Tailwind CSS · shadcn/ui</text>
-    <text x="34" y="281" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">No GitHub</text>
-    <text x="128" y="281" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">3 anos e 3 meses</text>
+    <text x="34" y="96" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Cargo</text>
+    <text x="128" y="96" fill="#334155" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Frontend / Tech Lead Pleno</text>
+    <text x="34" y="126" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Local</text>
+    <text x="128" y="126" fill="#334155" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Lauro de Freitas, BA</text>
+    <text x="34" y="156" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Principal</text>
+    <text x="128" y="156" fill="#334155" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Next.js · React · TypeScript</text>
+    <text x="34" y="186" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Dados</text>
+    <text x="128" y="186" fill="#334155" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Prisma · PostgreSQL</text>
+    <text x="34" y="216" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Qualidade</text>
+    <text x="128" y="216" fill="#334155" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Zod · Better Auth · RHF</text>
+    <text x="34" y="246" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">UI</text>
+    <text x="128" y="246" fill="#334155" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Tailwind CSS · shadcn/ui</text>
+    <text x="34" y="276" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">No GitHub</text>
+    <text x="128" y="276" fill="#334155" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">3 anos e 3 meses</text>
 
-  <!-- Right column: KPIs -->
   
     <g>
       <rect x="458" y="74" width="166" height="64" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <text x="472" y="97" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.4">REPOSITÓRIOS</text>
-      <text x="472" y="123" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">17</text>
+      <text x="472" y="123" fill="#0f172a" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">17</text>
     </g>
     <g>
       <rect x="636" y="74" width="166" height="64" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <text x="650" y="97" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.4">ESTRELAS</text>
-      <text x="650" y="123" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">3</text>
+      <text x="650" y="123" fill="#0f172a" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">3</text>
     </g>
     <g>
       <rect x="458" y="150" width="166" height="64" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <text x="472" y="173" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.4">SEGUIDORES</text>
-      <text x="472" y="199" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">9</text>
+      <text x="472" y="199" fill="#0f172a" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">9</text>
     </g>
     <g>
       <rect x="636" y="150" width="166" height="64" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <text x="650" y="173" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.4">CONTRIBUIÇÕES (12M)</text>
-      <text x="650" y="199" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">1.745</text>
+      <text x="650" y="199" fill="#0f172a" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">1.745</text>
     </g>
 
-  <!-- Languages bar -->
-  <text x="458" y="242" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">LINGUAGENS NOS REPOS PÚBLICOS</text>
+  <text x="458" y="242" fill="#0891b2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">LINGUAGENS NOS REPOS PÚBLICOS</text>
   <rect x="458" y="252" width="344" height="8" rx="4" fill="#e2e8f0"/>
   <g clip-path="url(#lang-bar)">
-    <rect x="458" y="252" width="203" height="8" fill="#0f766e"/><rect x="661" y="252" width="83" height="8" fill="#0284c7"/><rect x="744" y="252" width="41" height="8" fill="#64748b"/><rect x="785" y="252" width="17" height="8" fill="#94a3b8"/>
+    <rect x="458" y="252" width="203" height="8" fill="#0891b2"/><rect x="661" y="252" width="83" height="8" fill="#22d3ee"/><rect x="744" y="252" width="41" height="8" fill="#64748b"/><rect x="785" y="252" width="17" height="8" fill="#94a3b8"/>
   </g>
   
-      <circle cx="463" cy="276" r="4" fill="#0f766e"/>
+      <circle cx="463" cy="276" r="4" fill="#0891b2"/>
       <text x="473" y="280" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">TypeScript <tspan fill="#64748b">59%</tspan></text>
-      <circle cx="639" cy="276" r="4" fill="#0284c7"/>
+      <circle cx="639" cy="276" r="4" fill="#22d3ee"/>
       <text x="649" y="280" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">JavaScript <tspan fill="#64748b">24%</tspan></text>
       <circle cx="463" cy="296" r="4" fill="#64748b"/>
       <text x="473" y="300" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">HTML <tspan fill="#64748b">12%</tspan></text>

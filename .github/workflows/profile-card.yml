@@ -1,4 +1,4 @@
-name: Profile Card
+name: Profile Card & Achievements
 
 on:
   schedule:
@@ -9,8 +9,8 @@ permissions:
   contents: write
 
 jobs:
-  update-card:
-    name: Generate profile-card SVGs
+  update-cards:
+    name: Generate profile SVGs
     runs-on: ubuntu-latest
 
     steps:
@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Generate profile cards
+      - name: Generate profile card and achievements
         env:
           GITHUB_USERNAME: code-front-braga
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -31,12 +31,12 @@ jobs:
 
       - name: Commit updated SVGs
         run: |
-          if git diff --quiet generated/profile-card-*.svg; then
+          if git diff --quiet generated/*.svg; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add generated/profile-card-dark.svg generated/profile-card-light.svg
-          git commit -m "chore: update profile card stats"
+          git add generated/profile-card-dark.svg generated/profile-card-light.svg generated/achievements-dark.svg generated/achievements-light.svg
+          git commit -m "chore: update profile cards and achievements"
           git push

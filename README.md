@@ -4,42 +4,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="devbraga — Leonardo Braga, Frontend Engineer & Tech Lead Pleno" src="./assets/header-dark.svg" width="840" />
+    <img alt="devbraga — Leonardo Braga, Frontend Engineer &amp; Tech Lead Pleno" src="./assets/header-dark.svg" width="840" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://devbraga-professional-lp.vercel.app/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-site-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-site-light.svg" />
-      <img alt="Site e Cases" src="./assets/link-site-dark.svg" height="36" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/leonardo-braga-8b7856216/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" />
-      <img alt="LinkedIn" src="./assets/link-linkedin-dark.svg" height="36" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/dev.braga.tech/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-instagram-light.svg" />
-      <img alt="Instagram" src="./assets/link-instagram-dark.svg" height="36" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/devbraga-professional" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-pro-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-pro-light.svg" />
-      <img alt="devbraga-professional" src="./assets/link-pro-dark.svg" height="36" />
-    </picture>
-  </a>
+  <a href="https://devbraga-professional-lp.vercel.app/" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-site-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-site-light.svg" /><img alt="Site e Cases" src="./assets/link-site-dark.svg" height="36" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/leonardo-braga-8b7856216/" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/link-linkedin-dark.svg" height="36" /></picture></a>&nbsp;&nbsp;<a href="https://www.instagram.com/dev.braga.tech/" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-instagram-light.svg" /><img alt="Instagram" src="./assets/link-instagram-dark.svg" height="36" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/devbraga-professional" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-pro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-pro-light.svg" /><img alt="devbraga-professional" src="./assets/link-pro-dark.svg" height="36" /></picture></a>
 </p>
 
 <br />
@@ -66,9 +36,9 @@ Gosto de código simples e arquitetura bem pensada — sem complexidade desneces
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&theme=light" />
-    <img alt="Stack principal: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Prisma, PostgreSQL, HTML, CSS, Git e Styled Components" src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&amp;theme=dark&amp;perline=11" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&amp;theme=light&amp;perline=11" />
+    <img alt="Stack principal: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Prisma, PostgreSQL, HTML, CSS, Git e Styled Components" src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&amp;theme=dark&amp;perline=11" height="48" />
   </picture>
 </p>
 
@@ -84,7 +54,7 @@ Gosto de código simples e arquitetura bem pensada — sem complexidade desneces
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./generated/achievements-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./generated/achievements-light.svg" />
-    <img alt="Conquistas no GitHub via lowlighter/metrics" src="./generated/achievements-dark.svg" width="840" />
+    <img alt="Conquistas e marcos de code-front-braga no GitHub" src="./generated/achievements-dark.svg" width="840" />
   </picture>
 </p>
 
