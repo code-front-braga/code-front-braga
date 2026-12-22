@@ -46,7 +46,7 @@
 
 ### Sobre mim
 
-Desenvolvedor Web Frontend e **Tech Lead Pleno**, cursando o 7º semestre de Ciência da Computação. Trabalho principalmente com **Next.js**, **React** e **TypeScript**, construindo aplicações e landing pages rápidas, acessíveis e fáceis de manter.
+Desenvolvedor Web Frontend e **Tech Lead Pleno**. Trabalho principalmente com **Next.js**, **React** e **TypeScript**, construindo aplicações e landing pages rápidas, acessíveis e fáceis de manter.
 
 Gosto de código simples e arquitetura bem pensada — sem complexidade desnecessária, com foco em performance real e decisões técnicas claras. Projetos comerciais e cases em produção ficam em **[@devbraga-professional](https://github.com/devbraga-professional)** e no [meu site](https://devbraga-professional-lp.vercel.app/).
 

@@ -10,17 +10,17 @@ const OUT_DIR = join(__dirname, '..', 'generated');
 
 const THEMES = {
   dark: {
-    bg: '#0b1116',
-    panel: '#0f1720',
+    bg: '#070c12',
+    panel: '#0c141d',
     panelBorder: '#1e293b',
     divider: '#1e293b',
     text: '#f1f5f9',
     subtext: '#cbd5e1',
     muted: '#64748b',
-    accent: '#2dd4bf',
-    accentSoft: '#134e4a',
+    accent: '#22d3ee',
+    accentSoft: '#164e63',
     barTrack: '#1e293b',
-    langPalette: ['#2dd4bf', '#38bdf8', '#94a3b8', '#475569'],
+    langPalette: ['#22d3ee', '#38bdf8', '#94a3b8', '#475569'],
   },
   light: {
     bg: '#f8fafc',
@@ -30,10 +30,10 @@ const THEMES = {
     text: '#0f172a',
     subtext: '#334155',
     muted: '#64748b',
-    accent: '#0f766e',
-    accentSoft: '#ccfbf1',
+    accent: '#0891b2',
+    accentSoft: '#cffafe',
     barTrack: '#e2e8f0',
-    langPalette: ['#0f766e', '#0284c7', '#64748b', '#94a3b8'],
+    langPalette: ['#0891b2', '#22d3ee', '#64748b', '#94a3b8'],
   },
 };
 
@@ -169,7 +169,6 @@ function renderCardSvg(data, themeName) {
   const specs = [
     ['Cargo', 'Frontend / Tech Lead Pleno'],
     ['Local', 'Lauro de Freitas, BA'],
-    ['Formação', 'Ciência da Computação (7º sem.)'],
     ['Principal', 'Next.js · React · TypeScript'],
     ['Dados', 'Prisma · PostgreSQL'],
     ['Qualidade', 'Zod · Better Auth · RHF'],
@@ -179,10 +178,10 @@ function renderCardSvg(data, themeName) {
 
   const specRows = specs
     .map(([label, value], i) => {
-      const y = 92 + i * 27;
+      const y = 96 + i * 30;
       return `
-    <text x="34" y="${y}" fill="${t.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">${escapeXml(label)}</text>
-    <text x="128" y="${y}" fill="${t.subtext}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">${escapeXml(value)}</text>`;
+    <text x="34" y="${y}" fill="${t.muted}" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">${escapeXml(label)}</text>
+    <text x="128" y="${y}" fill="${t.subtext}" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">${escapeXml(value)}</text>`;
     })
     .join('');
 
@@ -205,7 +204,7 @@ function renderCardSvg(data, themeName) {
     <g>
       <rect x="${kpi.x}" y="${kpi.y}" width="166" height="64" rx="10" fill="${t.panel}" stroke="${t.panelBorder}" stroke-width="1"/>
       <text x="${kpi.x + 14}" y="${kpi.y + 23}" fill="${t.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.4">${escapeXml(kpi.label.toUpperCase())}</text>
-      <text x="${kpi.x + 14}" y="${kpi.y + 49}" fill="${t.text}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">${escapeXml(kpi.value)}</text>
+      <text x="${kpi.x + 14}" y="${kpi.y + 49}" fill="${t.text}" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">${escapeXml(kpi.value)}</text>
     </g>`,
     )
     .join('');

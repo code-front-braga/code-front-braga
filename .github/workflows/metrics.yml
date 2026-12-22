@@ -28,7 +28,7 @@ jobs:
           plugin_achievements_secrets: no
           committer_message: "chore: update achievements (dark)"
           extras_css: |
-            .chart-bars, .achievement { --color-accent-fg: #2dd4bf; }
+            .chart-bars, .achievement { --color-accent-fg: #22d3ee; }
 
   achievements-light:
     name: Achievements (light)
@@ -55,4 +55,4 @@ jobs:
             #metrics-end { display: none; }
             h2, .field, .name, .value, .text-bold { color: #0f172a !important; }
             .description, .info { color: #475569 !important; }
-            .chart-bars, .achievement { --color-accent-fg: #0f766e; }
+            .chart-bars, .achievement { --color-accent-fg: #0891b2; }

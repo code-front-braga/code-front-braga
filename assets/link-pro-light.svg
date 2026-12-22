@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="152" height="36" viewBox="0 0 152 36" fill="none" role="img" aria-label="devbraga-professional">
   <rect x="0.75" y="0.75" width="150.5" height="34.5" rx="17.25" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-  <path d="M17 14.5 L13.5 18 L17 21.5 M23 14.5 L26.5 18 L23 21.5" stroke="#0f766e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="34" y="22.5" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">devbraga-pro</text>
+  <path d="M17 14.5 L13.5 18 L17 21.5 M23 14.5 L26.5 18 L23 21.5" stroke="#0891b2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="22.5" fill="#0f172a" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">devbraga-pro</text>
   <path d="M132 14.5 L136.5 14.5 L136.5 19 M136.5 14.5 L131 20" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="228" viewBox="0 0 840 228" fill="none" role="img" aria-label="devbraga — Leonardo Braga, Frontend Engineer e Tech Lead Pleno">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="228" viewBox="0 0 840 228" fill="none" role="img" aria-label="devbraga — Leonardo Braga, Frontend Engineer e Tech Lead Pleno">
   <defs>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e2e8f0" stroke-width="0.75" stroke-opacity="0.75"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e2e8f0" stroke-width="0.65" stroke-opacity="0.78"/>
     </pattern>
-    <radialGradient id="glow" cx="80%" cy="46%" r="48%">
-      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#0f766e" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    <radialGradient id="glow" cx="81%" cy="49%" r="46%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#0891b2" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="bg" x1="0" y1="0" x2="840" y2="228" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
       <stop offset="100%" stop-color="#f8fafc"/>
     </linearGradient>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0d9488" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0d9488" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="rule" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.95"/>
-      <stop offset="35%" stop-color="#0f766e" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#22d3ee" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="card-clip">
@@ -68,40 +68,38 @@
     <!-- Top accent hairline -->
     <rect x="0" y="0" width="840" height="2.5" fill="url(#rule)"/>
 
-    <!-- Architectural monogram (right side) -->
+    <!-- Official brand mark inside architectural construction grid (right side) -->
     <g class="float-slow">
-      <circle cx="696" cy="112" r="78" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="696" cy="112" r="56" stroke="#0f766e" stroke-width="0.95" stroke-opacity="0.32" stroke-dasharray="4 5"/>
-      <line x1="600" y1="112" x2="792" y2="112" stroke="#cbd5e1" stroke-width="0.9"/>
-      <line x1="696" y1="26" x2="696" y2="198" stroke="#cbd5e1" stroke-width="0.9"/>
+      <circle cx="696" cy="114" r="78" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="696" cy="114" r="56" stroke="#0891b2" stroke-width="0.95" stroke-opacity="0.40" stroke-dasharray="4 5"/>
+      <line x1="600" y1="114" x2="792" y2="114" stroke="#cbd5e1" stroke-width="0.9"/>
+      <line x1="696" y1="26" x2="696" y2="202" stroke="#cbd5e1" stroke-width="0.9"/>
 
-      <rect x="650" y="66" width="92" height="92" rx="18" fill="#ffffff" stroke="#0f766e" stroke-opacity="0.5" stroke-width="1.35"/>
-      <path d="M676 92 L664 112 L676 132" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M716 92 L728 112 L716 132" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M703 88 L689 136" stroke="#64748b" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="649" y="67" width="94" height="94" rx="20" fill="#ffffff" stroke="#0891b2" stroke-opacity="0.42" stroke-width="1.25"/>
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABlCAYAAAC7vkbxAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAARISURBVHhe7ZxBctpAEEW9xCuWbL3mFByFm3AU7uAqsvUpMEuOYlfDTKUZ1BhG3dO/pflVb5FKUrH18iQsZL+9pS1X681ytd4vV+vzcrX+Wq7Wu+Vq/ZF/v09n74fTdvHvuF8cvs+Lw/fX5defp9vjnGT8CGy7mPGjg04CFofvnztIUJZCB3tAQgkV06VU7lJBKeGO4+7yh9OpqRQgsS3/sT55D6sYgipJ//vLA/+IXssTe66KW94Ppw0JKQ/4s/RaBvZyFbdCtmOEEL0WtpoqbjnuxgrJzLqWMVVYCSFmWcv4Kji6QjKzqEWvCo6NEGLStehWwbETkplULTZVcOyFEJOoxa4KThshmZC12FfBaSuECFVLmyo47YVkoGtpWwXHTwgBWQvdT7o/UK3wFZKBqcWnCg6GEMK1Ft8qODhCMs1r8a+CgyeEaFILThUcTCEZs1qwquBgCyFUa8GsgoMvhKDHkkZLwZdBxBBCXJ/IqFz6Qm/gAKARRwhRXQl9ovefPCKxhFRf5NNTggMHAI1YQvblgX5mcU5XRCwh1deRXogNm/JAP7v0cPPAAUAjjpBzeZBfWb+o61NdR14MKTGEjJaRh3/qwhaietskL70tC3qRxxWiVsXQLi+FIWvBE2JShTS8WrCEmFYhDasWDCFNq5CGUYu/EJcqpPk9/pPxEwJRhTS/WnyEQFUhzaeWtkKgq5DWtpZ2Qqrfy0BYu1rshYSsQpp9LbZCQlchzbYWGyEqT4mgz+busY2QEK+iNKYvRV/IJE9Tj6Z7+lIWUn6wc5jud1npChn1NmvU6T4RqSuk6jGd6NN9zEhXyFf5wc5hyIUQk3+5W073lZa+kFn94Ezd0xWhL4SofsIw0vRlEDZCiEmXkq4bil9/ZOyEEHQLZXJfteteM0pshWQmUYtdFZw2QojQtdhWwWknJBOqljZVcNoLIULU0q4Kjo+QDGQt7avg+AohoN7i9amC4y8k41qLbxUcHCGESy3+VXCwhGSa1IJTBQdTCGFaC1YVHFwhGdVaMKvg4AshVKTY3J3VJoYQYtQt/RgyiDhCiOpKcK8ZJbGEVD/zhX3d4MQSUvVUS5zTFRFLSPV1xPaJdU1iCam+Q9xPWQaUB/mV9Yu6PtV15MWoJIaQ6ldX5fCvJdhCTN5ZTKcvUDG4QqpfUT2zdE8LUAqeEJMqpOHVgiXEtAppWLVgCGlahTSMWvyFuFQhzb8WPyEQVUjzq8VHCFQV0nxqaSsEugpp6afNNRLTTkjVrXOUtavFXkjIKqTZ12IrJHQV0mxrsREyqSqk2dSiL2SSVUjTr0VPyCyqkKZXi46QWVUhTaeWcUJmXYW0cbVchdCBLQ/2X/QqHqy+lquQ/cABl+hVvLCXf6b85+mDhGwHDvwQvYqKvVDL/5839kclvQqF/VULibv5C+mbZMrrSa9CcVItdzL40ilM7dGbvvtdxRx3QyJ+AZj0ze1zMWaoAAAAAElFTkSuQmCC" x="668" y="86" width="56" height="56" preserveAspectRatio="xMidYMid meet"/>
 
-      <circle cx="696" cy="34" r="2.2" fill="#0f766e" fill-opacity="0.85"/>
-      <circle cx="774" cy="112" r="2.2" fill="#94a3b8"/>
-      <circle cx="696" cy="190" r="2.2" fill="#94a3b8"/>
-      <circle cx="618" cy="112" r="2.2" fill="#94a3b8"/>
+      <circle cx="696" cy="36" r="2.2" fill="#0891b2" fill-opacity="0.9"/>
+      <circle cx="774" cy="114" r="2.2" fill="#94a3b8"/>
+      <circle cx="696" cy="192" r="2.2" fill="#94a3b8"/>
+      <circle cx="618" cy="114" r="2.2" fill="#94a3b8"/>
     </g>
 
     <!-- Eyebrow + status -->
     <g>
-      <circle cx="44" cy="44" r="4" fill="#0f766e" class="pulse"/>
-      <circle cx="44" cy="44" r="3.5" fill="#0f766e"/>
-      <text x="58" y="48" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">LEONARDO BRAGA · LAURO DE FREITAS, BA</text>
+      <circle cx="44" cy="44" r="4" fill="#22d3ee" class="pulse"/>
+      <circle cx="44" cy="44" r="3.5" fill="#0891b2"/>
+      <text x="58" y="48" fill="#475569" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2">LEONARDO BRAGA · LAURO DE FREITAS, BA</text>
     </g>
 
-    <!-- Main display wordmark -->
-    <text x="40" y="122" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-2.4">devbraga<tspan fill="#0f766e">.</tspan></text>
+    <!-- Official devbraga wordmark (Sulphur Point) -->
+    <image href="data:image/png;base64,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" x="40" y="68" width="279" height="62" preserveAspectRatio="xMinYMid meet"/>
 
     <!-- Role subtitle -->
-    <text x="42" y="154" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="-0.2">Frontend Engineer &amp; Tech Lead Pleno</text>
+    <text x="42" y="156" fill="#334155" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" letter-spacing="-0.1">Frontend Engineer &amp; Tech Lead Pleno</text>
 
     <!-- Bottom metadata line -->
     <line x1="42" y1="176" x2="540" y2="176" stroke="#cbd5e1" stroke-width="1"/>
-    <text x="42" y="198" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">Next.js · React · TypeScript · Arquitetura limpa · Alta performance</text>
+    <text x="42" y="198" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Next.js · React · TypeScript · Arquitetura limpa · Alta performance</text>
   </g>
 
   <rect x="0.75" y="0.75" width="838.5" height="226.5" rx="14" stroke="#cbd5e1" stroke-width="1.2"/>

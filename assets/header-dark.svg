@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="228" viewBox="0 0 840 228" fill="none" role="img" aria-label="devbraga — Leonardo Braga, Frontend Engineer e Tech Lead Pleno">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="228" viewBox="0 0 840 228" fill="none" role="img" aria-label="devbraga — Leonardo Braga, Frontend Engineer e Tech Lead Pleno">
   <defs>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.55"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.65" stroke-opacity="0.55"/>
     </pattern>
-    <radialGradient id="glow" cx="80%" cy="46%" r="48%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#0f766e" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0b1116" stop-opacity="0"/>
+    <radialGradient id="glow" cx="81%" cy="49%" r="46%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#070c12" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="bg" x1="0" y1="0" x2="840" y2="228" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b1116"/>
-      <stop offset="100%" stop-color="#0f1720"/>
+      <stop offset="0%" stop-color="#070c12"/>
+      <stop offset="100%" stop-color="#0c141d"/>
     </linearGradient>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="rule" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.9"/>
-      <stop offset="35%" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#22d3ee" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#1e293b" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="card-clip">
@@ -68,43 +68,38 @@
     <!-- Top accent hairline -->
     <rect x="0" y="0" width="840" height="2" fill="url(#rule)"/>
 
-    <!-- Architectural monogram (right side) -->
-    <g class="float-slow" opacity="0.92">
-      <!-- Construction guide circles & axes -->
-      <circle cx="696" cy="112" r="78" stroke="#1e293b" stroke-width="1"/>
-      <circle cx="696" cy="112" r="56" stroke="#2dd4bf" stroke-width="0.9" stroke-opacity="0.28" stroke-dasharray="4 5"/>
-      <line x1="600" y1="112" x2="792" y2="112" stroke="#1e293b" stroke-width="0.9"/>
-      <line x1="696" y1="26" x2="696" y2="198" stroke="#1e293b" stroke-width="0.9"/>
+    <!-- Official brand mark inside architectural construction grid (right side) -->
+    <g class="float-slow">
+      <circle cx="696" cy="114" r="78" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="696" cy="114" r="56" stroke="#22d3ee" stroke-width="0.95" stroke-opacity="0.35" stroke-dasharray="4 5"/>
+      <line x1="600" y1="114" x2="792" y2="114" stroke="#1e293b" stroke-width="0.9"/>
+      <line x1="696" y1="26" x2="696" y2="202" stroke="#1e293b" stroke-width="0.9"/>
 
-      <!-- Minimal geometric DB / bracket mark -->
-      <rect x="650" y="66" width="92" height="92" rx="18" fill="#0f1720" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.25"/>
-      <path d="M676 92 L664 112 L676 132" stroke="#2dd4bf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M716 92 L728 112 L716 132" stroke="#f1f5f9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M703 88 L689 136" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="649" y="67" width="94" height="94" rx="20" fill="#0b131c" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.25"/>
+      <image href="data:image/png;base64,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" x="668" y="86" width="56" height="56" preserveAspectRatio="xMidYMid meet"/>
 
-      <!-- Corner ticks -->
-      <circle cx="696" cy="34" r="2.2" fill="#2dd4bf" fill-opacity="0.8"/>
-      <circle cx="774" cy="112" r="2.2" fill="#475569"/>
-      <circle cx="696" cy="190" r="2.2" fill="#475569"/>
-      <circle cx="618" cy="112" r="2.2" fill="#475569"/>
+      <circle cx="696" cy="36" r="2.2" fill="#22d3ee" fill-opacity="0.9"/>
+      <circle cx="774" cy="114" r="2.2" fill="#475569"/>
+      <circle cx="696" cy="192" r="2.2" fill="#475569"/>
+      <circle cx="618" cy="114" r="2.2" fill="#475569"/>
     </g>
 
     <!-- Eyebrow + status -->
     <g>
-      <circle cx="44" cy="44" r="4" fill="#2dd4bf" class="pulse"/>
-      <circle cx="44" cy="44" r="3.5" fill="#2dd4bf"/>
-      <text x="58" y="48" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">LEONARDO BRAGA · LAURO DE FREITAS, BA</text>
+      <circle cx="44" cy="44" r="4" fill="#22d3ee" class="pulse"/>
+      <circle cx="44" cy="44" r="3.5" fill="#22d3ee"/>
+      <text x="58" y="48" fill="#94a3b8" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2">LEONARDO BRAGA · LAURO DE FREITAS, BA</text>
     </g>
 
-    <!-- Main display wordmark -->
-    <text x="40" y="122" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-2.4">devbraga<tspan fill="#2dd4bf">.</tspan></text>
+    <!-- Official devbraga wordmark (Sulphur Point) -->
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQEAAAA5CAYAAAA2sp6JAAAQAElEQVR4Aeyd23XkxhGGB8zAdgDelZ/lcxyBpUikjWSpSCRFonUK8quPtA7AdgTS+P+aaBBoVPUNIHeH7D2oAbq7Ln9dugYzBLl3l2f6d71e34is4/0zQfiszSgw70XW8eazBj7A3XwEnq0J3HykhgMjAi80AqMJvNDEDrdGBGojMJpAbaQG34jAC4iA5cJoAlZUxtyIwCuKwGgCryjZw9URASsCowlYURlzIwKvKAKjCbyiZA9XX1cEar0dTaA2UoNvROCFRmA0gRea2OHWiEBtBJqawPXhqT+ebPtJ19CvOkdi/L3GX9UaP4MPe6JvV/SVrqGmJ+0kgw58S6lJj+eT9IMp1c24K17SxxOYyBN3SFNXcsE1eWCtS7fnw3r+er0SL+xA2Az2NN8VL+RmIk7o5tyla42z5Tqxjz/ggJ4sjjl8CR7iAZ0ek6omIDAE5CrAv4ruRQQFAlAkxt9qjYKgGJ/scWDhITEUH5h+ks3vV8QYAgNYwA5GsWSPv2sV31L6RvNnHGBMdTNu0i3f8Yc8QMgTdwg9+Mk1eWAN/4nDKbmQbYoQfcQdf7ADYTPYEwjWsQsWDf1D+mIjw5dI5A7dnNEFkWvs7JRJB7ZSqvZX8ikG7GIffzhD6I848HWDQzpCTnSGZ03FGGwUaSAd1Db2iDExiXg4Q+hnHZuLfomGQ/LMs76hsOi8ZJvArBAwBMRRYU4D7l7yAObaZGqdlD4cBA+JMYsi0UnCwA4OCimH5cdENg7REa+7zsKNXSiV/zhN04d00hqjQ0QR4I+lyxJjDt6Yi+rNgeCaZBtZ7KNvvWRdEzNiTkHv+KWLjYcuirzkD/LkmvyhExzBJnp0ga2UkNGSfyArQlcNBhShExxsLnAwZh7i2iLWqkhY8C/WNv7k5FgnbuBgT2A78rNmUVzfnd0mIFAkCUM7oYYJwBE0QDWIbVmFhXcgAnQEDwkMQdtqfxjNm/Hjw2jzim382Ew2Dry7iR9q9OC/+CjWI3HEB5oBhS919Yfs99YCzXpjb9bV60v0ATz1DiScwhBqQdO99QQO6nrjm/Q1H8JCfVHbYGqWlwA+gAVMGrYfuyYgULFLHym4NRLAUQxd+oSH4BxK+hqMrsNGkF5wabg5vE3ZnezZDonaGGKgxvMd5wIRt7P9pxla/u+gCD+2wbBbq5i4l4/v4JOeM+uKjUMjQXUTCQe5pB6b5Axm4hdqyVirmhIWcBDfKv4ME1jIKXslw2Yv7ZqA2ADWm3SJmwcg0WsuepMKUkvCeBeP5KmM82zKb6QfXHHuooJlU6JjmZsvzNvaea108u4CwFCSZb02bhZu5C3C72LxKT7Ev6cWaKZv53hepAd7bNoeXRZ+5qJOrqtIOPC5Nu5VOsWEvma/Zixdm1Y2vYNaIS7eujm/aQIzsJJDJBjHv1aSwyHNb0V0fNZailFi9iEs4MCOzfAwi02KDRycA2kp4sl93ka3tUE9GYtXpoqHl+h/FyXzDMQZH97hvAifIxEXcpHTwDszRWPyKP4UE/rNdU2yRrxlepo0/lrEHHUBJvBpKhyunbD68AI/sUdHxM/4YfXgq/ypbWjgIHYtOIhVNcIGLPgPFuIBHsbgy9lqwoKipQkIGJsOYt4ijMcEfzdNE4ACn675gusHnQEbiyGs9bwIC47QtT3xd7LFgU1wbfi0EPGABdrxzALW7dxpXxDOfuDLbG45BXzLqP2C22w2IHmgSIKG2e+gW9fkgqbg+Y4Mdzhezr2mhz7qANtco4e7qA+yydxSFywoBuTRswELchKd8CfqJa/kmPEkppIfYvEPYcA+m8hnulyI6aR/4MA2viw4LpcLGEo6xJY/KrEEv4WFM1jAAR7G4CMm5H2Jf95qfnVpAmLLdWsChPFNgiWzOwScIuS2mqD1gvSwoA8cBGBn25oQHooMLJ4MG2HZqPBLD3Z02hx8Dl34Niv+wNtIHhZf08MKuCgE4vswk3mVL4FfLLni9WLtyVCUxTqQTT4GcBf0FdcGgY26okkby49TlX48CuyvPB/hBAc1lY0pGETwUEvIINtDNEVPjs0uM1MxvmKiyUNHsAQcoQmoO5Esr8BJFM4HgdoXgQRcMcGpPmEBh1U4NBeShd5UrDgWHi9g2Es3q7dJuaUs2oJh9sPcSMLSHE90Sg7/iwUCbyTJEDfs4X+cXp/5WED+l7kZ+zJeXdBQW+x78QITvoBrpd6/XPnBJvQZkxX5gm/kOFkJQzYdOKprChySpK7N3GrNPYTFiwcyNPddjljwSFjIB/Hw6tUT3cyHJqAZDxxGqhMlPZtDIAluk2NS4HXtVj1StTtIHpjSBT4WrAuFjwQW3+auIVWSjNPGEpctvXEtdwZ7br20xuaFLL40/+tYrPmJy3rsXqvgc5uvO5cdNZX6FjHTiLpwzBiIRXUuFQ9i6jUO9pmXm4g3d2aPVmNJFd0JHO+6AEzXGKOcczcpYHSpKgeFBRzgSe0dDVLQJywECjxhnLwsdmc+D/PCl8inQzZBOse4J6aH/Z998oqeu4G1X+QBrCkRv3TOG3tNkHdfL7aernQeeSid34xVT+TA88WLxUaHN5jj2ZJLLx40o0MNfsbi1bXnwjLPnYAXpDOSFQ3VBtwLVDHh0VDF+R8OD48Nr5c8Pg/jIqviI6bQMjdfkPCeZNXGbzZjnwrFsvb/z5YGybfkYd1UFnXScdgX6aAZ1ehZ+7Rg0MUptS0c5LIlJjK9O1oayU44TggLeohLnKo+0wS8ovY2QbXyyCiAgIPilHc2C0fMZ2IhaRYW3jVk6uEQZhJs8dV8QejFFJ0PBhpehcXC0aBhw8pt7GZiHnixn5frT2qCm1iuJLv8X8kvl3NMyOUyZ1x4Pp1WT7LJ5tOpeJgfBeTHEpOihjJDLZaNJpqA9Y4FUynA8LTQkULmsUjV1jmHQJs+S3s67yXI+5wp1eEwE64VbwNqyT08DK5AYeFIHgqql2XzTkKrZ24+qes7Tt54xXgadRWBF2UjY+W5Sx9NwNSvQHUpNJU9TNY0Fa9zP2h4/ldv07pfECrhXoPgo0BPTHtk3Ehl8po2QFdHxYKnq6YGKtQvLCV9Fo7niucCMnNRwp8R3S8pt136aAJWoLqU7WFtZo4+IbdR9kSDTSwUVArGi4XXsLz5rls1+fkUccMvqd4cG983K5/voOfOwsvnES9LOr3YWnk4ggPZZp00AUvIA42RXvJuEdf6LCzr9ae+tux7dwO7z/26CyBuVhPgLqD3tr4mbq1xAWcqY/me8hwdW3aP6OzR1yNTwtisc1bYKzeLm6dmnW4TUEFbxWxarZxsBpfopUiflOZ3/o1ZzbF5sbuZ18D6gnDXGMTHgQ7OPXRqHpRXLw+Wjz14kTlTF/o88r79j/wWDs//KNNzLum0cGCnJAdPNWVym9VBE8gynLhYU8xesHiaiie7npQyvnqbON30Z34hGOGcWihS6uXBi71ETjtKm7bVkOdL1GP5xDMRp8VUG6+E4aI3EgsHGIuyMDVQlz6agPd5Ji3wBixbVgWKoEPbhf3Iw1Iju9d23oz32XN50lA+nv2FYERP0XYlNypIzt5G9HxMxKuGnq4z/QBIqS6eo55KGMAJmY1AdVMrj44SdX10pAl4n3m53T0rad6jwKlTXvGkf0Iplase9wRdnZxiMpMowzFGXjK9uwiJVh9eg6lWAKN8B6v3M3x8hO0wzfGy9JxWU/KlJiZebdfIWvitueKb5Szk1UGt/KzGPike1J93J2oLzbN3ShjFbRUASms376xufxI4Ak7x7ReTGWEBB3iSlQtYDgdLWNgA/AUWnjtA56Xhn/ftfvzjJOhO1fGFoCeX8ubGbB7imOOpWfPyyRN0VtxrdHo85NJa8zBYvOac8kjuigWvesInC8cp8RQOclJV23LEe4PjbtKqHYk0Hd1x5U4AS17H5Fa0W7mCVJUsAKzI65gEi6CvWOsvZyzRFxJHM+CPO4KxqEgFBS6KKuVFl4cLmZS/d+w+m1CjUP7ju+erl/8a1R6P91jvoZqajeHLfFk8eb4djSexLDaiiE71QzOy6geWQ3e6yi1NhDpEVzPFJgBAyFJAsLwit/jDnIABij8pFca1LwoW75xesLoaQQYLwWvB6MbI8c8rQIc9O03RcQfTlAv5zqZDBl8tA4d/OclSqjySQ68J9tYUvvD7+NSWZdaaI2dQuhbjyTldy46JqRhaGpHYw+E2Rq1WvyGJdzmEhbz2YFl0hCYwJ4zNtywkF2w+3jmLwRcoEgUokpWoqR56xYMCsLAZqpInPGyAHJbqbi7jLZuajwJsBImdduAz/uNTUal8J1/4nvMxl/eijQJDTjd+VNUUNmZfaNj4xFQVzbXt5Y14UktV8cSgcMDr4oDHI2GhGXm1jV/Eo+quQDjYZ+SWveaZrJoPTQDOGWCuWAgY3SoETSAAjSh/QQZAgI8BojuFtZ4XYaF4cliwTcDAw+c7CHwRC+80rPGnnHN6eBfEVhVM4SKJtRvbS3aVrQJT3ED4iK/EI/pOLMgFBQKFuDj6+IMx+OQsH5tWvIiV9+6HcrDhA7T4wYLqi5qKvrDp8IWlZhIOcuHVARhiPDcYoqEZC2tg8PRE9tKZeiMuHh/6iQc5xH/wBV7hYAwONj4xCXkPiwdeliaADgULgASMoUUAwjBAaQbCdWWjAYg5yJJjLuc46xuasZRkaDYkBqIpRCwEibWNzmTAO3XP73ETo0TVbojuGr6doDHhxYBc4CO+hlxIljwQC/JAnjTlHk0N0NVSWFAeqSfweJw7PygqMa99gUdTu8OLzY5RE9wN5BoeNmIsqSViCq1rqhRTmckfigeYqTvOHjN2iBm5BAshAQdjMJJ3Tzan9/LFP//z/ouf//trIF2jZNMEmBBRvADQ5WkHwcfxJoUKGH86CdkmuQpmNgC6K1i3LMJEUWcDLQl4dDrl4J20ZK/VEP4356PVSORXzJ6ipohJtQ/CAD+xrKknGgIbEYpu5M7ozq1v1lZYmuQ2SuwB/rk6//Lz/9Q8pvvLdHkT6DLdM7drAgAUnZm0QwUnLCT6/nLeP26B0XlEY6mQeNc5on8tS1LBe1ZjOcP/Nb6qa+XxzJriTqu5iQsDsWSjnFJPchx95KZUD2LdHsKCDLLo2C72jXiqNlsj17vfdw+KXS/X97smEO0LJEk7CvKUgjsJC64RKPzi+gjlNjkFelZiA0b5jz5w34eJvhd0nOV/FwL5gQ9s3myxFpRTU+gosNnLwkAcyN+RWKIcPdV/eRmBlMAiwhewoC9lqRmHZiI9nLP80+93+2cV7q4f3CaAtlkxjQCQRSPIiHCGREl8IumaOn5M08QdBQGjk9diwTC87yTPwTVzh0iK0IOflp4jBW7pC3OySXMhnsSgxQZY8Z/fu+A66PtUL7Mf5LDVD2oQH4jBIfgzBvSAAb0t+sg79Q2WGE/zYwN2ahSLj/9TACzkFf01YtgmrzR2rosyv/12+XC5lXHIdgAAAyJJREFUXh716/ruevdjtglc9E8AQ/HpTDMAKAkELIRxlHJNMAFFcAiwpHcHPCntu9NO7HFCOHi6bY0FfeCItGCRFFgIEnMannrgI7Y3JHzM9xgiDhtdUsJYp8dD+skHObByQQzwFTkKVexTj/9VWB5RtV9N01TyA1/WfrBRqLXUWODR5PoMfk3ljxkD+VrH0rLBHPq9+n6Tt1S3KjxBv7ipb+yRS+IAcQ0xn6vreJcD35ouH//2h4+//PWPb+8uk/Rf77n+15d/yN8JCMzmmB4SxyYELPS15gDENUkC5EYmDsRH0uFJCQcjW/V51gcW9IEj0oIFnmqFjYzSHW1jf6FGNQu79HGns+jROF5TgAtfvNA68QQD/kKp/xR3ZG86S7eJpUlJJbNseX7gT4iBp2qWDTy6Xp/dOrR0SXaNgXqexBfOWuN4qxf07/Tqa3t92Sbu/bHj3bPYM7IV45/mlTE4zJpAm2SpCXg2xFokNv4vX/5pqY+7uDDOIwIjAo8R0GZyN9ojV7jyfqel6m4kaPjEL6MJfOIEDPO3GwHdBfBwnPl9gLzqusOV3LMfowk8e8iHwc8hAmxgUfdn+VmWz9yWO9yS195JWPLPOjeawLOGexj71BFg84p+Eg42ME8E7hqB1rKH5JHhyT2Pjy/nvLXPbn40gc8uJQPQU0SAjSvi9p3HkeMtPJuZRsB8lVlDRyrHXcDNfBQA/GgCRGHQa4hAfPdPfaUR3Gtz84y++U2/1vhlJn5xx9MRdfJTBn58G8c3cR5N4CbSNECeEAH9bPyS+5xOM+C392gGENfcJfCLO9w9cPsf7yAuzr+bawD4MZoAURj04iMw/8hv1wgMx2kGEHcFpU2/Fue5hpv6GBDBjyYQIzHOLz4Cq0Zw5mbl7uJmGwBJH02AKAx6NRGYGwG37fx04KjfPJrNk4VnNpWjmJrlRxNoDtkQuPUI0AhEPDbL7wz0PN7Lpmfzo+PWw3EZTeDmUzgcqI1AyqdGEL/Npxlwd8DmhlJWbvkh3vklNnH7zzjlu8nxaAI3mbYB+swITI+/GMfmhqxfIHox7/xp7P4PAAD//+lc8uYAAAAGSURBVAMAi/K9CGXKpS0AAAAASUVORK5CYII=" x="40" y="68" width="279" height="62" preserveAspectRatio="xMinYMid meet"/>
 
     <!-- Role subtitle -->
-    <text x="42" y="154" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="-0.2">Frontend Engineer &amp; Tech Lead Pleno</text>
+    <text x="42" y="156" fill="#cbd5e1" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" letter-spacing="-0.1">Frontend Engineer &amp; Tech Lead Pleno</text>
 
     <!-- Bottom metadata line -->
     <line x1="42" y1="176" x2="540" y2="176" stroke="#1e293b" stroke-width="1"/>
-    <text x="42" y="198" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">Next.js · React · TypeScript · Arquitetura limpa · Alta performance</text>
+    <text x="42" y="198" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Next.js · React · TypeScript · Arquitetura limpa · Alta performance</text>
   </g>
 
   <rect x="0.75" y="0.75" width="838.5" height="226.5" rx="14" stroke="#1e293b" stroke-width="1.2"/>
