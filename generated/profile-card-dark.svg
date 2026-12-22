@@ -35,7 +35,7 @@
     <text x="34" y="254" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">UI</text>
     <text x="128" y="254" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Tailwind CSS · shadcn/ui</text>
     <text x="34" y="281" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">No GitHub</text>
-    <text x="128" y="281" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Atualiza no Action</text>
+    <text x="128" y="281" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">3 anos e 3 meses</text>
 
   <!-- Right column: KPIs -->
   
@@ -47,7 +47,7 @@
     <g>
       <rect x="636" y="74" width="166" height="64" rx="10" fill="#0f1720" stroke="#1e293b" stroke-width="1"/>
       <text x="650" y="97" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.4">ESTRELAS</text>
-      <text x="650" y="123" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">28</text>
+      <text x="650" y="123" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">3</text>
     </g>
     <g>
       <rect x="458" y="150" width="166" height="64" rx="10" fill="#0f1720" stroke="#1e293b" stroke-width="1"/>
@@ -57,20 +57,22 @@
     <g>
       <rect x="636" y="150" width="166" height="64" rx="10" fill="#0f1720" stroke="#1e293b" stroke-width="1"/>
       <text x="650" y="173" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.4">CONTRIBUIÇÕES (12M)</text>
-      <text x="650" y="199" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">1.743</text>
+      <text x="650" y="199" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">1.745</text>
     </g>
 
   <!-- Languages bar -->
   <text x="458" y="242" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">LINGUAGENS NOS REPOS PÚBLICOS</text>
   <rect x="458" y="252" width="344" height="8" rx="4" fill="#1e293b"/>
   <g clip-path="url(#lang-bar)">
-    <rect x="458" y="252" width="241" height="8" fill="#2dd4bf"/><rect x="699" y="252" width="69" height="8" fill="#38bdf8"/><rect x="768" y="252" width="34" height="8" fill="#94a3b8"/>
+    <rect x="458" y="252" width="203" height="8" fill="#2dd4bf"/><rect x="661" y="252" width="83" height="8" fill="#38bdf8"/><rect x="744" y="252" width="41" height="8" fill="#94a3b8"/><rect x="785" y="252" width="17" height="8" fill="#475569"/>
   </g>
   
       <circle cx="463" cy="276" r="4" fill="#2dd4bf"/>
-      <text x="473" y="280" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">TypeScript <tspan fill="#64748b">70%</tspan></text>
+      <text x="473" y="280" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">TypeScript <tspan fill="#64748b">59%</tspan></text>
       <circle cx="639" cy="276" r="4" fill="#38bdf8"/>
-      <text x="649" y="280" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">JavaScript <tspan fill="#64748b">20%</tspan></text>
+      <text x="649" y="280" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">JavaScript <tspan fill="#64748b">24%</tspan></text>
       <circle cx="463" cy="296" r="4" fill="#94a3b8"/>
-      <text x="473" y="300" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">CSS / HTML <tspan fill="#64748b">10%</tspan></text>
+      <text x="473" y="300" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">HTML <tspan fill="#64748b">12%</tspan></text>
+      <circle cx="639" cy="296" r="4" fill="#475569"/>
+      <text x="649" y="300" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">CSS <tspan fill="#64748b">6%</tspan></text>
 </svg>
