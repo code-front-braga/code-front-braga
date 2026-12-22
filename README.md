@@ -1,71 +1,103 @@
-<h1 align="left">Olá, programadores! Sou o Leonardo.</h1>
+<a id="top"></a>
 
-> **Projetos comerciais e portfólio atual:** [@devbraga-professional](https://github.com/devbraga-professional) · [Site e cases em produção](https://devbraga-professional-lp.vercel.app/)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="devbraga — Leonardo Braga, Frontend Engineer & Tech Lead Pleno" src="./assets/header-dark.svg" width="840" />
+  </picture>
+</p>
 
-###
-
-# 👋 Sobre mim
-
-Atuo em Desenvolvimento Web com foco na construção e manutenção de aplicações modernas utilizando Next.js como principal framework. Tenho interesse em arquitetura de software e busco desenvolver uma base sólida em boas práticas, organização de código e decisões técnicas bem estruturadas.
-
-Valorizo código simples, legível e eficiente, evitando complexidade desnecessária e priorizando soluções fáceis de manter. Estou em constante evolução técnica, aplicando o aprendizado na prática e contribuindo para o desenvolvimento de interfaces modernas e bem estruturadas.
-
----
-
-## 🛠️ Stack
-
-### Tecnologias principais
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-
-### Autenticação & Qualidade
-![Better Auth](https://img.shields.io/badge/Better%20Auth-000000?style=flat)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat)
-![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat)
-
-### UI
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat)
-
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/leonardo-braga-8b7856216/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=black&labelColor=&style=for-the-badge" height="30" alt="linkedin logo"  />
+<p align="center">
+  <a href="https://devbraga-professional-lp.vercel.app/" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-site-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-site-light.svg" />
+      <img alt="Site e Cases" src="./assets/link-site-dark.svg" height="36" />
+    </picture>
   </a>
-</div>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/leonardo-braga-8b7856216/" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" />
+      <img alt="LinkedIn" src="./assets/link-linkedin-dark.svg" height="36" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/dev.braga.tech/" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-instagram-light.svg" />
+      <img alt="Instagram" src="./assets/link-instagram-dark.svg" height="36" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/devbraga-professional" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-pro-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-pro-light.svg" />
+      <img alt="devbraga-professional" src="./assets/link-pro-dark.svg" height="36" />
+    </picture>
+  </a>
+</p>
 
-###
+<br />
 
-<h2 align="left">Tecnologias e Bibliotecas</h2>
+### Sobre mim
 
-###
+Desenvolvedor Web Frontend e **Tech Lead Pleno**, cursando o 7º semestre de Ciência da Computação. Trabalho principalmente com **Next.js**, **React** e **TypeScript**, construindo aplicações e landing pages rápidas, acessíveis e fáceis de manter.
 
-<div align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/prisma/prisma-original.svg" height="40" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=styledcomponents" height="40" alt="styledcomponents logo"  />
-</div>
+Gosto de código simples e arquitetura bem pensada — sem complexidade desnecessária, com foco em performance real e decisões técnicas claras. Projetos comerciais e cases em produção ficam em **[@devbraga-professional](https://github.com/devbraga-professional)** e no [meu site](https://devbraga-professional-lp.vercel.app/).
 
-###
+<br />
 
-<img src='https://wallpapercave.com/wp/wp11846969.jpg' alt='Logo Nextjs' />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./generated/profile-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./generated/profile-card-light.svg" />
+    <img alt="Resumo técnico e métricas de code-front-braga" src="./generated/profile-card-dark.svg" width="840" />
+  </picture>
+</p>
+
+<br />
+
+### Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&theme=light" />
+    <img alt="Stack principal: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Prisma, PostgreSQL, HTML, CSS, Git e Styled Components" src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,prisma,postgres,html,css,git,styledcomponents&theme=dark" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Também no dia a dia: <strong>Better Auth</strong> · <strong>Zod</strong> · <strong>React Hook Form</strong> · <strong>shadcn/ui</strong></sub>
+</p>
+
+<br />
+
+### Conquistas
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./generated/achievements-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./generated/achievements-light.svg" />
+    <img alt="Conquistas no GitHub via lowlighter/metrics" src="./generated/achievements-dark.svg" width="840" />
+  </picture>
+</p>
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="devbraga — Obrigado pela visita" src="./assets/footer-dark.svg" width="840" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub><a href="#top">↑ voltar ao topo</a> · <a href="https://github.com/code-front-braga?tab=repositories">Repositórios</a> · <a href="https://github.com/devbraga-professional">Perfil profissional</a></sub>
+</p>

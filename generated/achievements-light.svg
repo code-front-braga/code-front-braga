@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="88" viewBox="0 0 840 88" fill="none" role="img" aria-label="Conquistas aguardando primeira execução do workflow Metrics">
+  <rect x="0.75" y="0.75" width="838.5" height="86.5" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <text x="420" y="39" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Conquistas via lowlighter/metrics</text>
+  <text x="420" y="60" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Configure o secret METRICS_TOKEN e rode Actions → Metrics → Run workflow</text>
+</svg>
