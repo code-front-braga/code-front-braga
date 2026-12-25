@@ -5,7 +5,7 @@
   <circle cx="28" cy="24" r="4" fill="#22d3ee"/>
   <text x="42" y="28" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">ACHIEVEMENTS</text>
   <text x="150" y="28" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">/ marcos no GitHub</text>
-  <text x="812" y="28" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">atualizado em 24/12/2026</text>
+  <text x="812" y="28" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">atualizado em 25/12/2026</text>
 
   
     <g>
@@ -13,9 +13,9 @@
       <text x="44" y="92" fill="#f1f5f9" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Constância</text>
       <rect x="332" y="78" width="62" height="20" rx="10" fill="#0b2530" stroke="#155e75" stroke-width="0.9"/>
       <text x="363" y="91.5" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600">OURO</text>
-      <text x="44" y="111" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">1.749 contribuições nos últimos 12m</text>
+      <text x="44" y="111" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">1.752 contribuições nos últimos 12m</text>
       <rect x="44" y="120" width="350" height="4" rx="2" fill="#1e293b"/>
-      <rect x="44" y="120" width="262" height="4" rx="2" fill="#22d3ee"/>
+      <rect x="44" y="120" width="263" height="4" rx="2" fill="#22d3ee"/>
     </g>
     <g>
       <rect x="430" y="66" width="382" height="68" rx="10" fill="#0c141d" stroke="#1e293b" stroke-width="1"/>
@@ -31,7 +31,7 @@
       <text x="44" y="174" fill="#f1f5f9" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Sequência</text>
       <rect x="332" y="160" width="62" height="20" rx="10" fill="#0b2530" stroke="#155e75" stroke-width="0.9"/>
       <text x="363" y="173.5" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600">PLATINA</text>
-      <text x="44" y="193" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Recorde 47d · atual 0d (12m)</text>
+      <text x="44" y="193" fill="#64748b" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Recorde 47d · atual 1d (12m)</text>
       <rect x="44" y="202" width="350" height="4" rx="2" fill="#1e293b"/>
       <rect x="44" y="202" width="350" height="4" rx="2" fill="#22d3ee"/>
     </g>
